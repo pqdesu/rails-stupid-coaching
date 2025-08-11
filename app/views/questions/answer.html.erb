@@ -1,0 +1,19 @@
+<div
+class="border-start border-5 border-secondary m-4"
+style="background-color: #e1e3e1"
+>
+<p class="ms-3"><%= @question%></p>
+<p class="ms-3">- You</p>
+</div>
+
+<div
+class="border-start border-5 border-secondary m-4"
+style="background-color: #e1e3e1"
+>
+<p class="ms-3"><%= @answer%></p>
+<p class="ms-3">- Your coach</p>
+</div>
+
+<%= link_to root_path, class: "btn btn-info m-4" do %>
+  <i class="fa-solid fa-house"></i> Ask a new question
+<% end %>

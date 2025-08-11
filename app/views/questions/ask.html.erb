@@ -1,0 +1,17 @@
+<h1 class="text-center">What's your question?</h1>
+<form action="/answer" data-turbo="false">
+  <div class="d-flex justify-content-center mt-5">
+    <input
+    type="text"
+    name="question"
+    placeholder="Type your question here:"
+    class="form-control w-50"
+    value=<%= params[:question] %>
+      >
+    <input
+    type="submit"
+    value="Ask!"
+    class="btn btn-info ms-2"
+    >
+  </div>
+</form>
